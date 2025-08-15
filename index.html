@@ -3,9 +3,254 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Company Profile - Priti Fahira Yunita</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>TechRex - Technology Revolution Experience</title>
+    <link rel="icon" type="image/png" href="assets/images/logo-techrex.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+    <header class="sticky top-0 z-50 shadow-sm shadow-gray-300 px-4 bg-sky-50">
+        <div class="relative max-w-screen-lg mx-auto py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between">
+            <a class="flex items-center text-2xl font-black" href="/">
+                <span><img src="assets/images/logo-techrex.png" alt="logo-techrex" width="30px" height="auto"></span>
+                <span>TechRex</span>
+            </a>
+            <input class="peer hidden" type="checkbox" id="navbar-open">
+            <label class="cursor-pointer absolute right-0 mt-1 text-xl sm:hidden" for="navbar-open">
+                <label class="sr-only">Toogle Navigation</label>
+                <svg xmlns="http://www.w3.org/2000/svg" width="0.88em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96c0-17.7 14.3-32 32-32h384c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zm0 160c0-17.7 14.3-32 32-32h384c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zm448 160c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32h384c17.7 0 32 14.3 32 32z" /></svg>
+            </label>
+            <nav class="peer-checked:block hidden sm:block py-4 sm:py-0" aria-label="Header Navigation">
+                <ul class="flex flex-col gap-y-4 sm:flex-row sm:gap-x-8">
+                    <li><a class="text-gray-600 hover:text-sky-800" href="#home">Home</a></li>
+                    <li><a class="text-gray-600 hover:text-sky-800" href="#profile">Our Profile</a></li>
+                    <li><a class="text-gray-600 hover:text-sky-800" href="#portfolio">Portfolio</a></li>
+                    <li><a class="text-gray-600 hover:text-sky-800" href="#message">Message Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="home" class="relative w-full">
+            <div class="relative w-full h-screen">
+                <img class="absolute w-full h-full object-cover" src="assets/images/bg-blue.png" alt="Background Home">
+                <div class="relative flex flex-col items-center justify-center text-center h-full p-6 sm:p-4 md:p-3">
+                    <h4 class="text-lg sm:text-2xl md:text-3xl">Hi! <span class="font-bold text-lg sm:text-2xl md:text-3xl" id="displayName">Name</span>, Welcome To <span class="font-bold">TechRex</span></h4>
+                    <h3 class="text-3xl sm:text-4xl md:text-5xl font-bold my-2">Technology Revolution Experience</h3>
+                    <p class="mt-2 text-lg sm:text-xl md:text-2xl italic max-w-2xl">Bringing Technology Revolution for Your Best Experience.</p>
+                </div>
+            </div>
+        </section>
+        <section id="profile" class="py-2 bg-sky-50 scroll-mt-20">
+            <div class="container mx-auto px-6 my-2">
+                <!-- About -->
+                <div class="text-center max-w-3xl mx-auto mb-4">
+                    <h3 class="font-bold text-lg sm:text-2xl md:text-3xl mb-4">- Our Profile -</h3>
+                    <p class="text-gray-800 text-sm sm:text-lg leading-normal">
+                        TechRex is a technology company focused on innovative digital solutions 
+                        to help businesses thrive in the modern era.
+                    </p>
+                </div>
+                <!-- Visi & Misi -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    <!-- Visi -->
+                    <div class="bg-sky-200 p-4 rounded-lg shadow text-center">
+                        <h4 class="text-xl font-semibold mb-3">Visi</h4>
+                        <p class="text-gray-800 leading-normal">
+                            Be a leader of the technology revolution that changes the way the world works and interacts.
+                        </p>
+                    </div>
+                    <!-- Misi -->
+                    <div class="bg-sky-200 p-4 rounded-lg shadow text-center">
+                        <h4 class="text-xl font-semibold mb-3">Misi</h4>
+                        <p class="text-gray-800 leading-normal">
+                            Delivering innovative and sustainable technology solutions that are easy to use, 
+                            have a positive impact, and provide an unforgettable experience for every user.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto px-6 my-4">
+                <h3 class="text-center font-bold text-lg sm:text-xl md:text-2xl mb-3">- Our Team -</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-6 gap-6 mx-auto">
+                    <div class="relative bg-gray-50 rounded-lg overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/agung.png" alt="Agung" class="w-full h-auto object-cover">
+                        <div class="absolute bottom-0 w-full bg-white p-2 opacity-80">
+                            <h4 class="font-semibold text-sm">Steph Jowan Agung</h4>
+                            <p class="text-xs">Project Manager</p>
+                        </div>
+                    </div>
+                    <div class="relative bg-gray-50 rounded-lg overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/retno.png" alt="Retno" class="w-full h-auto object-cover">
+                        <div class="absolute bottom-0 w-full bg-white p-2 opacity-80">
+                            <h4 class="font-semibold text-sm">Retno Handayani</h4>
+                            <p class="text-xs">Business Analyst</p>
+                        </div>
+                    </div>
+                    <div class="relative bg-gray-50 rounded-lg overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/priti.png" alt="Priti" class="w-full h-auto object-cover">
+                        <div class="absolute bottom-0 w-full bg-white p-2 opacity-80">
+                            <h4 class="font-semibold text-sm">Priti Fahira</h4>
+                            <p class="text-xs">System Analyst</p>
+                        </div>
+                    </div>
+                    <div class="relative bg-gray-50 rounded-lg overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/ageng.png" alt="Ageng" class="w-full h-auto object-cover">
+                        <div class="absolute bottom-0 w-full bg-white p-2 opacity-80">
+                            <h4 class="font-semibold text-sm">Ageng Susila</h4>
+                            <p class="text-xs">Front-End Programmer</p>
+                        </div>
+                    </div>
+                    <div class="relative bg-gray-50 rounded-lg overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/erland.png" alt="Erland" class="w-full h-auto object-cover">
+                        <div class="absolute bottom-0 w-full bg-white p-2 opacity-80">
+                            <h4 class="font-semibold text-sm">Erland Naufal</h4>
+                            <p class="text-xs">Back-End Programmer</p>
+                        </div>
+                    </div>
+                    <div class="relative bg-gray-50 rounded-lg overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/wahyu.png" alt="Wahyu" class="w-full h-auto object-cover">
+                        <div class="absolute bottom-0 w-full bg-white p-2 opacity-80">
+                            <h4 class="font-semibold text-sm">Wahyu Widyatmoko</h4>
+                            <p class="text-xs">Human Resource</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-2 bg-white scroll-mt-20">
+            <div class="container mx-auto px-6 my-4">
+                <h3 class="text-center font-bold text-lg sm:text-xl md:text-2xl mb-4">- Our Client -</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-10 max-w-6xl mx-auto mb-6">
+                    <div class="overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/logo-astra-internasional.jpg" alt="Astra International" class="max-h-26 mx-auto object-cover p-2">
+                        <div class="w-full bg-white p-2">
+                            <h4 class="font-semibold text-sm">Astra International</h4>
+                            <a href="https://www.astra.co.id/" class="underline text-xs" target="_blank" >See Detail</a>
+                        </div>
+                    </div>
+                    <div class="overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/logo-itb.png" alt="ITB" class="max-h-26 mx-auto object-cover p-2">
+                        <div class="w-full bg-white p-2">
+                            <h4 class="font-semibold text-sm">Institut Teknologi Bandung</h4>
+                            <a href="https://itb.ac.id/" class="underline text-xs" target="_blank" >See Detail</a>
+                        </div>
+                    </div>
+                    <div class="overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/mandiri-sekuritas.png" alt="Mandiri Sekuritas" class="max-h-26 mx-auto object-cover p-2">
+                        <div class="w-full bg-white p-2">
+                            <h4 class="font-semibold text-sm">Mandiri Sekuritas</h4>
+                            <a href="https://www.mandirisekuritas.co.id/id" class="underline text-xs" target="_blank" >See Detail</a>
+                        </div>
+                    </div>
+                    <div class="overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/logo-mrt.jpg" alt="MRT Jakarta" class="max-h-26 mx-auto object-cover p-2">
+                        <div class="w-full bg-white p-2">
+                            <h4 class="font-semibold text-sm">MRT Jakarta</h4>
+                            <a href="https://jakartamrt.co.id/id" class="underline text-xs" target="_blank" >See Detail</a>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="text-center font-bold text-lg sm:text-xl md:text-2xl mb-4">- Our Partner - </h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto">
+                    <div class="flex items-center justify-center overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/logo-oracle.png" alt="Oracle" class="max-h-26 mx-auto object-cover p-2">
+                    </div>
+                    <div class="flex items-center justify-center overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/logo-cisco.png" alt="Cisco" class="max-h-26 mx-auto object-cover p-2">
+                    </div>
+                    <div class="flex items-center justify-center overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/logo-intel.png" alt="Intel" class="max-h-26 mx-auto object-cover p-2">
+                    </div>
+                    <div class="flex items-center justify-center overflow-hidden transition-all duration-300 ease-in-out hover:-translate-y-2">
+                        <img src="assets/images/logo-lenovo.png" alt="Lenovo" class="max-h-26 mx-auto object-cover p-2">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="message" class="py-8 bg-sky-500 scroll-mt-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto px-6 items-start">
+                <form id="messageForm" class="bg-white p-6 rounded-lg shadow-md space-y-4">
+                    <h3 class="font-bold text-xl sm:text-2xl mb-4">Message Us</h3>
+                    <div class="mb-1">
+                        <label for="nama" class="block font-semibold text-gray-700 mb-1">Name</label>
+                        <input type="text" id="nama" name="nama" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                    </div>
+                    <div class="mb-1">
+                        <label for="birth_date" class="block font-semibold text-gray-700 mb-1">Birth Date</label>
+                        <input type="date" id="birth_date" name="birth_date"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-sky-400">
+                    </div>
+                    <div class="mb-1">
+                        <span class="block font-semibold text-gray-700 mb-1">Gender</span>
+                        <label class="inline-flex items-center mr-4">
+                            <input type="radio" name="gender" value="Male" class="text-sky-500 focus:ring-sky-400">
+                            <span class="ml-2">Male</span>
+                        </label>
+                        <label class="inline-flex items-center">
+                            <input type="radio" name="gender" value="Female" class="text-sky-500 focus:ring-sky-400">
+                            <span class="ml-2">Female</span>
+                        </label>
+                    </div>
+                    <div class="mb-1">
+                        <label for="message_text" class="block font-semibold text-gray-700 mb-1">Message</label>
+                        <textarea id="message_text" name="message" rows="4"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-md resize-none focus:outline-none focus:ring-2 focus:ring-sky-400"></textarea>
+                    </div>
+                    <div class="mb-1">
+                        <button type="submit" class="w-full bg-sky-500 text-white font-semibold py-2 px-4 rounded-md hover:bg-sky-600 transition">
+                            Send
+                        </button>
+                    </div>
+                </form>
+                <h3 id="noMessage" class="font-semibold text-base sm:text-lg mb-4">You haven't sent any messages yet</h3>
+                <div id="yesMessage" class="hidden bg-white p-6 rounded-lg shadow-md space-y-4">
+                    <h3 class="font-semibold text-base sm:text-lg mb-4">Your message has been sent successfully!</h3>
+                    <p id="msgTime" class="mb-1"></p>
+                    <p id="msgName" class="mb-1"></p>
+                    <p id="msgBirth" class="mb-1"></p>
+                    <p id="msgGender" class="mb-1"></p>
+                    <p id="msgContent" class="mb-1"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-sky-50 p-6 text-center">
+    <p class="font-semibold mb-4">Find us at:</p>
+    <div class="flex justify-center gap-4 mb-2">
+        <a href="#" class="text-gray-500 hover:text-sky-500">
+        <i class="fab fa-instagram fa-2x"></i>
+        </a>
+        <a href="#" class="text-gray-500 hover:text-sky-500">
+        <i class="fab fa-facebook fa-2x"></i>
+        </a>
+        <a href="#" class="text-gray-500 hover:text-sky-500">
+        <i class="fab fa-twitter fa-2x"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/pritifahirayunita/" class="text-gray-500 hover:text-sky-500">
+        <i class="fab fa-linkedin fa-2x"></i>
+        </a>
+        <a href="#" class="text-gray-500 hover:text-sky-500">
+        <i class="fab fa-youtube fa-2x"></i>
+        </a>
+    </div>
+    <p class="text-gray-600">
+        © 2025 <span class="text-sky-500">CC SE Priti Fahira Yunita.</span> All rights reserved
+    </p>
+    </footer>
+
+    <!-- modal greetings -->
+    <div id="nameModal" class="fixed inset-0 flex items-center justify-center backdrop-blur-sm hidden z-50">
+        <div class="bg-white rounded-lg p-6 w-100 shadow-lg">
+            <h2 class="text-xl font-bold mb-4">Welcome, What's your name?</h2>
+            <input type="text" id="nameInput" placeholder="Enter your name" class="border border-gray-300 rounded p-2 w-full mb-4 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <button id="saveNameBtn" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded w-full">
+                Save
+            </button>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
 </body>
 </html>
